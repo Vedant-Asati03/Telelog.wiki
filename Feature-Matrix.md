@@ -290,36 +290,6 @@ config = Config().with_profile_thresholds(100, 1000, 5000)
 - ⚠️ Migration effort
 - ⚠️ Less flexibility
 
-## Feature Roadmap
-
-### Current (v0.1.0)
-
-- ✅ Basic logging (5 levels)
-- ✅ Structured logging
-- ✅ Context management
-- ✅ Performance profiling
-- ✅ Component tracking
-- ✅ Mermaid visualization
-- ✅ System monitoring
-- ✅ Python bindings
-- ✅ Async support
-
-### Planned (v0.2.0)
-
-- 🔄 Distributed tracing integration
-- 🔄 OpenTelemetry export
-- 🔄 Web dashboard
-- 🔄 Log aggregation
-- 🔄 Query interface
-
-### Future (v1.0.0)
-
-- 🔮 Machine learning anomaly detection
-- 🔮 Real-time alerting
-- 🔮 Cloud provider integrations
-- 🔮 Advanced visualizations
-- 🔮 Performance regression detection
-
 ## Ecosystem Integration
 
 ### Supported Frameworks
