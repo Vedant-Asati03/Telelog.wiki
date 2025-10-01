@@ -1,4 +1,4 @@
-## Table of Contents
+## Contents
 
 ### Getting Started
 - [Getting Started - Rust](Getting-Started-Rust)
