@@ -1,4 +1,4 @@
-# Telelog
+<img width="500" height="500" alt="mascot" src="https://github.com/user-attachments/assets/82fae3d2-9129-4a73-b196-baf43e77fff8" />
 
 **High-performance structured logging library with component tracking and visualization**
 
